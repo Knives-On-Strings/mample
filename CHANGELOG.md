@@ -1,3 +1,94 @@
+## v0.8.11 — 2026-12-08 — The DISK light is back in LLE; no white lines in the Windows standalones
+
+### Hosts & formats
+
+- **Fixed:** The Windows standalone apps no longer show thin white lines along the window at 125 % and other display scales.
+
+## v0.8.10 — 2026-12-08 — The licence asked once; the tour shows programs, the sequencer and the tabs
+
+### UI
+
+- **New:** The tour shows the program buttons. It runs once more after updating.
+- **Fixed:** The tour's disk-library card points to the disk name in the header, not the disk button that was removed.
+- **Fixed:** A tour or tutorial card shown above what it points at no longer covers it; Mample's "Play it" card covered the top of the keyboard.
+
+### Hosts & formats
+
+- **Fixed:** The Windows installers ask you to accept the licence once when installing for all users, not again after the administrator prompt.
+
+## v0.8.9 — 2026-12-02 — Mample plays all four programs; DSKlusion's fonts built in
+
+### Browser
+
+- **New:** Previewing a sound shows buttons 1 to 4 to hear each of its programs, and LOAD loads the one you picked.
+
+### UI
+
+- **New:** Each loaded half has buttons 1 to 4 beside its waveform to switch program, with the program's name; that half's notes stop and the other half plays on.
+- **Fixed:** Mample's bold and medium text is drawn at its real weight, and the tour and menus use Mample's font.
+
+### Hosts & formats
+
+- **New:** MIDI Program Change 1 to 4 selects that program on both halves.
+- **New:** A saved project reopens each half on the program it was playing.
+
+## v0.8.8 — 2026-11-29 — HLEv2 Copy Program; looped samples play their whole loop
+
+### Sound engine
+
+- **Fixed:** A looped sample with a silent byte inside its loop plays its whole loop, as on the Mirage; BEATS1 sound 3 no longer buzzes on its middle keys.
+
+## v0.8.6 — 2026-11-25 — HLEv2's front panel edits like OS 3.2; every save asks first
+
+### Sound engine
+
+- **Fixed:** Osc 2 Detune (P33) goes down to 0 as on the Mirage; a disk's 0 or 1 is no longer raised to 2.
+
+## v0.8.5 — 2026-11-25 — .mid import and export, drag-to-edit parameters, held keys repeat
+
+### UI
+
+- **Improved:** Settings and About use the same popup look as the rest of the app: tabs in a strip under the title, pill buttons.
+
+## v0.8.4 — 2026-11-23 — Program changes in HLEv2, step-by-step tutorials, a new look for popups
+
+### UI
+
+- **Improved:** Popups share one look with friendlier buttons, and Settings, About and the intro tour use one set of fonts and sizes.
+
+### Maintenance
+
+- Built on JUCE 9.0.6.
+
+## v0.8.3 — 2026-11-21 — The Mirage follows your host's tempo; notes land on time
+
+### Sound engine
+
+- **Improved:** Filter resonance (P37) is scaled closer to a real Mirage's: a tester heard our 40 as a Mirage's 20 to 22. Provisional until it is measured on hardware.
+
+## v0.8.0 — 2026-11-17 — Expansion cartridges: the sequencer expander, the ISF-1 and your own ROMs
+
+### Hosts & formats
+
+- **Fixed:** Each plug-in names its one VST3 preset "Default", so it passes the VST3 validator in pluginval.
+
+## v0.7.10 — 2026-11-14 — One-shots play to their end; sections show what plays
+
+### Sound engine
+
+- **Fixed:** One-shot wavesamples (loop off) now play to their real end, as on the Mirage; they were cut short at the end page, and some lost most of their sound.
+- **Fixed:** A wavesample whose start and end page are the same now gets its keys, as on the Mirage.
+
+### UI
+
+- **Improved:** The waveform's sections show exactly the pages each wavesample plays, and the Upper half no longer shows sections no key reaches.
+- **Fixed:** Where sections overlap, only the one sounding lights, and only while it sounds.
+
+### Hosts & formats
+
+- **Fixed:** Reopening a project saved at a different window size now resizes Mample's window if it is already open.
+- **Fixed:** A project restored while Mample's window was hidden now shows its disks and settings when the window appears.
+
 ## v0.7.8 — 2026-11-06 — The side block, macros, sampling and the LLE audio fix
 
 ### Browser
