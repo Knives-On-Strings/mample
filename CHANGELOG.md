@@ -1,3 +1,13 @@
+## v0.8.12 — 2026-12-10 — Filter resonance measured on a real Mirage
+
+### Sound engine
+
+- **Improved:** Filter resonance (P37) now follows a curve measured on a real Mirage: low and middle settings are noticeably more resonant, and settings 34 to 40 no longer sound the same.
+
+### Maintenance
+
+- Built on JUCE 9.0.7.
+
 ## v0.8.11 — 2026-12-08 — The DISK light is back in LLE; no white lines in the Windows standalones
 
 ### Hosts & formats
